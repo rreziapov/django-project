@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+{% load static %}
+<html>
+<head>
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="{% static 'css/article.css' %}">
+</head>
+<body>
+    <div class="header">
+        <img src="{% static 'img/dpb-logo.png' %}" alt="Логотип">
+    </div>
+
+    <div class="content">
+        <h1>Регистрация</h1>
+        <form method="POST">
+            {% csrf_token %}
+            <p>
+                <input type="text" name="username" placeholder="Логин" value="{{ username }}">
+            </p>
+            <p>
+                <input type="email" name="email" placeholder="Email (необязательно)">
+            </p>
+            <p>
+                <input type="password" name="password" placeholder="Пароль">
+            </p>
+			
+        {% if error %}
+            <div class="error">{{ error }}</div>
+        {% endif %}
+
+            <p>
+                <button type="submit">Зарегистрироваться</button>
+            </p>
+        </form>
+
+        <p>Уже есть аккаунт? <a href="{% url 'login' %}">Войти</a></p>
+    </div>
+</body>
+</html>

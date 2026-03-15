@@ -1,0 +1,77 @@
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    width: 960px;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header img {
+    width: 318px;
+}
+
+.back-link {
+    color: #ffffff;
+    text-decoration: underline;
+	font-size: 18px;
+    font-weight: bold;
+}
+
+.archive {
+    width: 960px;
+    margin: 0 0 0 50px;
+}
+
+.one-post {
+    margin-bottom: 40px;
+}
+
+.post-title {
+    border-bottom: 1px solid #ffffff;
+}
+
+.post-title a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.article-info {
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.article-author {
+    float: left;
+    width: 50%;
+	font-weight: bold;
+}
+
+.article-created-date {
+    text-align: right;
+}
+
+.article-text {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+.content {
+    width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.content .article-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}

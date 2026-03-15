@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+{% load static %}
+<html>
+<head>
+    <title>{{ post.title }}</title>
+	<link rel="stylesheet" href="{% static 'css/article.css' %}">
+</head>
+<body class="article">
+    <div class="header">
+        <img src="{% static 'img/dpb-logo.png' %}" alt="Логотип">
+        <a href="/" class="back-link">Все статьи</a>
+         <div class="auth-links">
+            {% if user.is_authenticated %}
+                <span>Пользователь: {{ user.username }}</span>
+                <a href="{% url 'logout' %}">Выйти</a>
+            {% else %}
+                <a href="{% url 'login' %}">Войти</a>
+                <a href="{% url 'register' %}">Регистрация</a>
+            {% endif %}
+         </div>
+    </div>
+
+    <div class="content">
+        <h1>{{ post.title }}</h1>
+
+        <div class="article-info">
+            <span class="article-author">{{ post.author.username }}</span>
+            <span class="article-created-date">{{ post.created_date }}</span>
+        </div>
+
+        <div class="article-text">
+            {{ post.text }}
+        </div>
+    </div>
+</body>
+</html>

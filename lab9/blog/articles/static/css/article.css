@@ -1,0 +1,359 @@
+body {
+    background: #6fcfb5; 
+    font-family: Tahoma, Arial, sans-serif;
+    color: #0f4d3a;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    width: 960px;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header img {
+    width: 318px;
+}
+
+.back-link {
+    color: #ffffff;
+    text-decoration: underline;
+	font-size: 18px;
+    font-weight: bold;
+}
+
+.archive {
+    width: 960px;
+    margin: 0 0 0 50px;
+}
+
+.one-post {
+    margin-bottom: 40px;
+}
+
+.post-title {
+    border-bottom: 1px solid #0f4d3a;  
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+}
+
+.post-title a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.article-info {
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.article-author {
+    float: left;
+    width: 50%;
+	font-weight: bold;
+}
+
+.article-created-date {
+    text-align: right;
+}
+
+.article-text {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+.content {
+    width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.content .article-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+/* СТРАНИЦА СОЗДАНИЯ ПОСТА */
+
+form {
+    max-width: 600px;
+    margin: 0;
+    padding: 0;
+}
+
+form p {
+    margin: 0 0 20px 0;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+    background: white;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+textarea {
+    min-height: 200px;
+}
+
+button {
+    background: #16a085;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e8f78;
+}
+
+.error {
+    color: #e74c3c;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0 20px 0;
+    font-weight: bold;
+    box-sizing: border-box;
+    width: 100%;
+	max-width: 400px;
+}
+
+/* СТРАНИЦА СОЗДАНИЯ ФОРМЫ РЕГИСТРАЦИИ И АВТОРИЗАЦИИ */
+
+.auth-links {
+     display: flex;
+    gap: 15px;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 8px 15px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.auth-links a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.auth-links a:hover {
+    text-decoration: none;
+}
+
+.auth-links span {
+    color: #ffffff;
+}
+input[type="text"],
+input[type="password"],
+input[type="email"],
+textarea {
+    width: 100%;
+    max-width: 400px; 
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 5px;
+    background: white;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Стиль для кнопки "Свернуть" */
+
+.fold-button {
+    float: right;
+    margin-left: 20px;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+    padding: 0;
+    font-size: 16px;
+}
+.article-info {
+    clear: right; 
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.one-post.folded .article-author,
+.one-post.folded .article-created-date,
+.one-post.folded .article-text {
+    display: none;
+}
+
+.one-post {
+    position: relative;
+}
+
+.one-post-shadow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: black;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+/* Стиль для параллакса */
+
+
+.header {
+    background: #d5f0e6;        
+    padding: 30px 20px;
+    border-radius: 0 0 30px 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.header .logo {
+    display: block;
+    width: 200px;
+    margin: 0 auto 20px;
+}
+
+.header-text-area {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.service-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #0f4d3a;          
+    margin: 0 0 15px 0;
+}
+
+
+.auth-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    font-size: 18px;
+}
+
+.auth-links a {
+    color: #0f4d3a;             
+    text-decoration: none;     
+    font-weight: 500;
+}
+
+.auth-links a:hover {
+    text-decoration: underline;
+}
+
+.auth-links span {
+    color: #0f4d3a;
+    font-weight: bold;
+}
+
+.icons-for-parallax {
+    position: relative;
+    height: 120px;
+    margin-top: 30px;
+    width: 100%;
+}
+
+.icons-for-parallax img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 70px;
+    height: auto;
+}
+
+.icon-for-parallax-first {
+    width: 60px !important;
+    margin-left: 100;
+    z-index: 1;
+}
+
+.icon-for-parallax-second {
+    width: 75px !important;       
+    margin-left: 35px;
+    margin-top: 15px;
+    z-index: 2;
+}
+
+.icon-for-parallax-third {
+    width: 90px !important;       
+    margin-left: 65px;
+    margin-top: 30px;
+    z-index: 3;
+}
+
+
+.header,
+.archive,
+.content {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 90%;
+}
+
+.header {
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+.icons-for-parallax {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.post-title a,
+.article-author,
+.article-created-date,
+.article-text {
+    color: #0f4d3a;  
+}
+
+.fold-button {
+    color: #0f4d3a;             
+    background: none;
+    border: none;
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+    padding: 0;
+    font-size: 16px;
+    float: right;
+    margin-left: 20px;
+}
+
+.fold-button:hover {
+    text-decoration: none;
+}
+
+.auth-links {
+    border: none !important;
+    background: none !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.logo {
+    position: relative;
+}

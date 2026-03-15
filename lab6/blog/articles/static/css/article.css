@@ -1,0 +1,171 @@
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    width: 960px;
+    margin: 20px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header img {
+    width: 318px;
+}
+
+.back-link {
+    color: #ffffff;
+    text-decoration: underline;
+	font-size: 18px;
+    font-weight: bold;
+}
+
+.archive {
+    width: 960px;
+    margin: 0 0 0 50px;
+}
+
+.one-post {
+    margin-bottom: 40px;
+}
+
+.post-title {
+    border-bottom: 1px solid #ffffff;
+}
+
+.post-title a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.article-info {
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.article-author {
+    float: left;
+    width: 50%;
+	font-weight: bold;
+}
+
+.article-created-date {
+    text-align: right;
+}
+
+.article-text {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+.content {
+    width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.content .article-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+/* СТРАНИЦА СОЗДАНИЯ ПОСТА */
+
+form {
+    max-width: 600px;
+    margin: 0;
+    padding: 0;
+}
+
+form p {
+    margin: 0 0 20px 0;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+    background: white;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+textarea {
+    min-height: 200px;
+}
+
+button {
+    background: #16a085;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e8f78;
+}
+
+.error {
+    color: #e74c3c;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0 20px 0;
+    font-weight: bold;
+    box-sizing: border-box;
+    width: 100%;
+	max-width: 400px;
+}
+
+/* СТРАНИЦА СОЗДАНИЯ ФОРМЫ РЕГИСТРАЦИИ И АВТОРИЗАЦИИ */
+
+.auth-links {
+     display: flex;
+    gap: 15px;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 8px 15px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.auth-links a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.auth-links a:hover {
+    text-decoration: none;
+}
+
+.auth-links span {
+    color: #ffffff;
+}
+input[type="text"],
+input[type="password"],
+input[type="email"],
+textarea {
+    width: 100%;
+    max-width: 400px; 
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 5px;
+    background: white;
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
